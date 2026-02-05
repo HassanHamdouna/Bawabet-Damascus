@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تأكيد الطلب</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="checkout-container">
+        <h2><i class="fas fa-shopping-basket"></i> مراجعة طلبك</h2>
+
+        <div id="checkout-items" class="order-summary"></div>
+
+        <div class="user-details">
+            <div class="input-group">
+                <label>الاسم الكامل</label>
+                <input type="text" id="cust-name" placeholder="أدخل اسمك الكريم">
+            </div>
+            <div class="input-group">
+                <label><i class="fas fa-phone"></i> رقم الهاتف</label>
+                <input type="tel" id="cust-phone" placeholder="مثال: 20 000 000">
+            </div>
+
+            <div class="input-group">
+                <label>طريقة الاستلام</label>
+                <select id="order-type" onchange="toggleDelivery()">
+                    <option value="pickup">استلام من المطعم (0 د.ت)</option>
+                    <option value="delivery">توصيل للمنزل</option>
+                </select>
+            </div>
+
+            <div id="delivery-section" class="input-group" style="display: none;">
+                <label>منطقة التوصيل</label>
+                <select id="delivery-location" onchange="updateTotalWithDelivery()">
+                    <option value="0" data-price="0">اختر المنطقة...</option>
+                    <option value="الزهراء" data-price="2">الزهراء (2 د.ت)</option>
+                    <option value="اخر الزهراء" data-price="3">اخر الزهراء (3 د.ت)</option>
+                    <option value="ابو مهل" data-price="3">ابو مهل (3 د.ت)</option>
+                    <option value="حمام الانف" data-price="3">حمام الانف (3 د.ت)</option>
+                    <option value="حمام الشط" data-price="6">حمام الشط (6 د.ت)</option>
+                    <option value="رادس" data-price="6">رادس (6 د.ت)</option>
+                    <option value="رادس الشط" data-price="7">رادس الشط (7 د.ت)</option>
+                    <option value="برج السدرين" data-price="9">برج السدرين (9 د.ت)</option>
+                    <option value="بيرالبي" data-price="7">بيرالبي (7 د.ت)</option>
+                    <option value="المدينة الجديدة" data-price="6">المدينة الجديدة (6 د.ت)</option>
+                    <option value="بن عروس" data-price="8">بن عروس (8 د.ت)</option>
+                    <option value="مقرين" data-price="9">مقرين (9 د.ت)</option>
+                    <option value="نعسان" data-price="10">نعسان (10 د.ت)</option>
+                    <option value="المروج" data-price="10">المروج (10 د.ت)</option>
+                    <option value="مرناق" data-price="8">مرناق (8 د.ت)</option>
+                    <option value="طاهر سفر" data-price="6">طاهر سفر (6 د.ت)</option>
+                    <option value="بوقرنين" data-price="3">بوقرنين (3 د.ت)</option>
+                    <option value="ياسمينات" data-price="8">ياسمينات (8 د.ت)</option>
+                    <option value="لوليجا" data-price="5">لوليجا (5 د.ت)</option>
+                    <option value="خليج" data-price="4">خليج (4 د.ت)</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>ملاحظات إضافية (اختياري)</label>
+                <textarea id="cust-notes" rows="2" placeholder="أي طلبات خاصة؟"></textarea>
+            </div>
+        </div>
+
+        <div class="total-section">
+            <span>الإجمالي النهائي:</span>
+            <span id="total-amount" class="total-price">0.00</span>
+        </div>
+
+        <button class="btn-confirm" onclick="sendOrder()">
+            <i class="fab fa-whatsapp"></i> تأكيد وإرسال عبر واتساب
+        </button>
+
+        <p style="text-align: center; margin-top: 15px;">
+            <a href="index.html" style="color: #666; text-decoration: none;"><i class="fas fa-arrow-right"></i> العودة
+                للمنيو</a>
+        </p>
+    </div>
+
+    <script src="checkout.js"></script>
+</body>
+
+</html>

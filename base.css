@@ -1,0 +1,83 @@
+/* css/_base.css */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-cairo);
+    line-height: 1.6;
+    color: var(--page-text);
+    direction: inherit;
+    text-align: inherit;
+    overflow-x: hidden; /* Prevents horizontal scroll */
+    background-color: var(--page-bg);
+}
+
+body[dir="rtl"] {
+    text-align: right;
+}
+
+body[dir="ltr"] {
+    text-align: left;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-md); /* Use variable for padding */
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* Section Titles for different backgrounds */
+.section-title-dark {
+    font-size: 3.5em; /* Consider using rem for scalability */
+    color: var(--page-text);
+    margin-bottom: var(--spacing-xs);
+    font-weight: bold;
+}
+
+.section-description-dark {
+    font-size: 1.2em;
+    color: var(--gray-text);
+    margin-bottom: var(--spacing-xxl);
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}
+
+.section-description-dark-small {
+    font-size: 1.1em;
+    color: var(--gray-text);
+    margin-bottom: var(--spacing-xl);
+    line-height: 1.6;
+}
+
+.section-title-light {
+    font-size: 3.5em;
+    color: var(--light-text);
+    margin-bottom: var(--spacing-xs);
+    font-weight: bold;
+}
+
+.section-description-light {
+    font-size: 1.2em;
+    color: var(--gray-text);
+    margin-bottom: var(--spacing-xxl);
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}

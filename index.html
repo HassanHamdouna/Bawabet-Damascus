@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مطعم بوابة دمشق</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="main.css">
+
+    <link rel="stylesheet" href="variables.css">
+    <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="layout.css">
+    <link rel="stylesheet" href="components.css">
+    <link rel="stylesheet" href="responsive.css">
+
+</head>
+
+<body>
+    <div class="top-bar">
+
+
+        <div class="container">
+
+
+            <div class="top-bar-logo">
+                <img src="images/logo.png" alt="شعار بوابة دمشق صغير">
+
+                <div class="restaurant-name-stacked">
+                    <span class="en-name">Bawabet Damascus</span>
+                    <span class="ar-name">بوابة دمشق</span>
+                </div>
+            </div>
+
+            <div class="contact-info">
+                <div class="time-box">
+                    <i class="far fa-clock"></i>
+                    <span>10:30 AM - 13:30 PM</span>
+                </div>
+                <div class="phone-box">
+                    <i class="fas fa-phone-alt"></i>
+                    <div class="phone-numbers">
+                        <a href="tel:+21625943191"> 191 943 25 </a>
+                        <a href="tel:+21625943190"> 190 943 25</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="top-controls" role="toolbar" aria-label="خيارات الموقع">
+                <div class="lang-select">
+                    <button class="lang-btn active" data-lang="ar">ع</button>
+                    <button class="lang-btn" data-lang="fr">FR</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <button id="themeToggle" class="theme-btn">🌙</button>
+            </div>
+
+
+        </div>
+    </div>
+
+
+
+    <nav class="navbar" id="mainNavbar" role="navigation" aria-label="القائمة الرئيسية">
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="#home" class="active" data-i18n="nav.home">الرئيسية</a></li>
+                <li><a href="#about" data-i18n="nav.about">من نحن</a></li>
+                <li><a href="#menu" data-i18n="nav.menu">القائمة</a></li>
+                <li><a href="#gallery" data-i18n="nav.gallery">خدماتنا</a></li>
+                <li><a href="#contact" data-i18n="nav.contact">التواصل</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+
+    <header>
+        <div class="hero-section" id="home">
+            <div class="slider-container">
+                <div class="slide active-slide" style="background-image: url('images/hero2.jpg');" role="img"
+                    aria-label="صورة عرض 1"></div>
+                <div class="slide" style="background-image: url('images/hero1.jpg');" role="img"
+                    aria-label="صورة عرض 2">
+                </div>
+                <div class="slide" style="background-image: url('images/hero3.jpg');" role="img"
+                    aria-label="صورة عرض 3">
+                </div>
+
+                <button class="slider-prev" aria-label="الشريحة السابقة">‹</button>
+                <button class="slider-next" aria-label="الشريحة التالية">›</button>
+                <div class="slider-dots" aria-hidden="false"></div>
+            </div>
+
+            <div class="overlay"></div>
+
+
+            <div class="container hero-content-wrapper">
+
+                <div class="hero-image">
+                    <img src="images/logo.png" alt="شعار بوابة دمشق">
+                </div>
+
+                <div class="hero-text">
+                    <h1 class="main-title">
+                        <span class="english-name">Bawabet Damascus</span>
+                        <span class="arabic-name">بوابة دمشق</span>
+                    </h1>
+                    <p class="subtitle" data-i18n="hero.subtitle">تجربة طعام استثنائية</p>
+                    <p class="description" data-i18n="hero.description">تجمع بين الأصالة السورية والحداثة العصرية،
+                        لتستمتع بأشهى الأطباق.</p>
+                    <div class="hero-buttons">
+                        <a href="#menu" class="btn btn-primary" data-i18n="hero.btn_menu">استكشف القائمة</a>
+                        <a href="#contact" class="btn btn-secondary" data-i18n="hero.btn_contact">اتصل بنا</a>
+                    </div>
+                    <div class="social-media-icons">
+                        <a href="https://www.facebook.com/profile.php?id=100068532166058" target="_blank"
+                            class="social-icon facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/bawabetdamascus/" target="_blank"
+                            class="social-icon instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@mashawibawabetdam?lang=en" target="_blank"
+                            class="social-icon tiktok"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://maps.app.goo.gl/xyHDPNW9UXsxVD2v6" target="_blank"
+                            class="social-icon google-map"><i class="fas fa-map-marker-alt"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="about-us-section" id="about">
+        <div class="container about-us-content-wrapper">
+            <div class="story-block">
+                <h2 class="section-title" data-i18n="story.title">قصة النجاح</h2>
+                <p class="story-description" data-i18n="story.description">منذ أكثر من 15 عاماً ونحن
+                    نقدم أشهى الأطباق السورية الأصيلة بجودة عالمية ومعايير حديثة.</p>
+                <div class="story-features">
+                    <div class="feature-item">
+                        <div class="icon-box">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3 data-i18n="story.feature.fast.title">خدمة سريعة</h3>
+                        <p data-i18n="story.feature.fast.desc">التزام بالمواعيد</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="icon-box">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3 data-i18n="story.feature.team.title">فريق محترف</h3>
+                        <p data-i18n="story.feature.team.desc">طهاة خبراء</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="icon-box">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <h3 data-i18n="story.feature.quality.title">جودة مضمونة</h3>
+                        <p data-i18n="story.feature.quality.desc">أفضل المكونات</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="vision-block">
+                <div class="vision-text-content">
+                    <h2 class="vision-title" data-i18n="vision.title">رؤيتنا</h2>
+                    <p class="vision-description" data-i18n="vision.description">أن نكون الوجهة الأولى لمحبي الطعام
+                        السوري الأصيل في تونس، وننشر ثقافة الضيافة الشامية العريقة.</p>
+                    <div class="customer-satisfaction">
+                        <span class="customer-count" data-i18n="vision.stats.count">1000+</span>
+                        <span class="customer-label" data-i18n="vision.stats.label">عميل سعيد</span>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <h2 class="section-title-dark" data-i18n="menu.title">قائمة الطعام</h2>
+            <p class="section-description-dark" data-i18n="menu.description">اكتشف تشكيلة واسعة من الأطباق
+                السورية الأصيلة المحضرة بأجود المكونات.</p>
+
+            <div class="menu-controls">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-category="all"><span
+                            data-i18n="filter.all">الكل</span></button>
+                    <button class="filter-btn " data-category="sandwiches"><span
+                            data-i18n="filter.sandwiches">السندويشات</span></button>
+                    <button class="filter-btn" data-category="salads"><span
+                            data-i18n="filter.salads">سلطات</span></button>
+                    <button class="filter-btn" data-category="hot-appetizers"><span
+                            data-i18n="filter.hot_appetizers">مقبلات ساخنة</span></button>
+                    <button class="filter-btn" data-category="appetizers"><span
+                            data-i18n="filter.appetizers">مقبلات</span></button>
+                    <button class="filter-btn" data-category="savory-pastries"><span
+                            data-i18n="filter.savory_pastries">معجنات سواريه</span></button>
+                    <button class="filter-btn" data-category="meals"><span
+                            data-i18n="filter.meals">الوجبات</span></button>
+                    <button class="filter-btn" data-category="meals-rice-regular"><span
+                            data-i18n="filter.rice_regular">الوجبات بالرز العادي</span></button>
+                    <button class="filter-btn" data-category="meals-rice-kabsah"><span
+                            data-i18n="filter.rice_kabsah">الوجبات بالرز الكبسة</span></button>
+                    <button class="filter-btn" data-category="family-skewers"><span
+                            data-i18n="filter.family_skewers">اطباق عائلية اسياخ</span></button>
+                    <button class="filter-btn" data-category="family-dishes"><span
+                            data-i18n="filter.family_dishes">اطباق عائلية</span></button>
+                    <button class="filter-btn" data-category="pizza"><span
+                            data-i18n="filter.pizza">بيتزا</span></button>
+                    <button class="filter-btn" data-category="pastries-pies"><span
+                            data-i18n="filter.pastries_pies">معجنات فطائر</span></button>
+                    <button class="filter-btn" data-category="desserts"><span
+                            data-i18n="filter.desserts">الحلويات</span></button>
+                    <button class="filter-btn" data-category="fruits"><span
+                            data-i18n="filter.fruits">فواكه</span></button>
+                    <button class="filter-btn" data-category="imperator"><span
+                            data-i18n="filter.imperator">امبراطور</span></button>
+                    <button class="filter-btn" data-category="chocolate"><span
+                            data-i18n="filter.chocolate">شوكولاتة</span></button>
+                    <button class="filter-btn" data-category="juices"><span
+                            data-i18n="filter.juices">العصائر</span></button>
+                    <button class="filter-btn" data-category="drinks"><span
+                            data-i18n="filter.drinks">المشروبات</span></button>
+                </div>
+                <div class="menu-search-info">
+                    <p class="menu-items-count-text" data-i18n="menu.items.info">يوجد أكثر من ٨ أصناف في كل قسم تقريباً
+                    </p>
+                    <div class="search-bar">
+                        <input type="text" placeholder="ابحث عن طبق" data-i18n-placeholder="menu.search.placeholder">
+                        <i class="fas fa-search"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-items-wrapper">
+                <div class="menu-items-grid" aria-live="polite">
+                    <!-- menu items will be rendered dynamically by js/menu-data.js and js/main.js -->
+                </div>
+                <button class="nav-arrow prev-arrow" aria-label="السابق"><i class="fas fa-chevron-right"></i></button>
+                <button class="nav-arrow next-arrow" aria-label="التالي"><i class="fas fa-chevron-left"></i></button>
+            </div>
+
+
+        </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <h2 class="section-title-light" data-i18n="services.title">خدماتنا للمناسبات</h2>
+            <p class="section-description-light" data-i18n="services.description">نجعل من مناسباتكم ذكرى لا تُنسى مع
+                أشهى الموائد الشامية الأصيلة.</p>
+
+            <div class="gallery-grid">
+
+                <div class="gallery-item-card">
+                    <div class="gallery-image-placeholder">
+                        <img src="images/ma3.PNG" alt="تجهيز أعراس" class="gallery-image">
+                    </div>
+                    <div class="gallery-item-details">
+                        <h3 class="gallery-item-title" data-i18n="services.weddings.title">بوفيه الأعراس والمناسبات</h3>
+                        <p class="gallery-item-description" data-i18n="services.weddings.desc">نقدم أرقى تشكيلة من
+                            المشاوي والمقبلات لليلة العمر، مع خدمة
+                            فندقية تليق بضيوفكم.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item-card">
+                    <div class="gallery-image-placeholder">
+                        <img src="images/ma2.PNG" alt="أعياد ميلاد" class="gallery-image">
+                    </div>
+                    <div class="gallery-item-details">
+                        <h3 class="gallery-item-title" data-i18n="services.parties.title">أعياد الميلاد والحفلات</h3>
+                        <p class="gallery-item-description" data-i18n="services.parties.desc">نوفر لكم الأجواء الدمشقية
+                            والمنيو المخصص للاحتفال بمناسباتكم
+                            العائلية الخاصة.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item-card">
+                    <div class="gallery-image-placeholder">
+                        <img src="images/ma1.PNG" alt="مناسف خاصة" class="gallery-image">
+                    </div>
+                    <div class="gallery-item-details">
+                        <h3 class="gallery-item-title" data-i18n="services.feasts.title">الولائم والمناسف الخاصة</h3>
+                        <p class="gallery-item-description" data-i18n="services.feasts.desc">مناسف لحم ودجاج فخمة مزينة
+                            بالمكسرات، تُحضر
+                            على الطريقة الأصلية للعزومات الكبيرة.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item-card">
+                    <div class="gallery-image-placeholder">
+                        <img src="images/ma4.jpg" alt="تجهيزات خارجية" class="gallery-image">
+                    </div>
+                    <div class="gallery-item-details">
+                        <h3 class="gallery-item-title" data-i18n="services.catering.title">تجهيز الحفلات الخارجية</h3>
+                        <p class="gallery-item-description" data-i18n="services.catering.desc">نأتي إليكم أينما كنتم مع
+                            خدمة التموين
+                            الكاملة (Catering) للمنازل ومقار العمل.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <div class="container contact-content-wrapper">
+            <div class="contact-info-block">
+                <h2 class="section-title-dark" data-i18n="contact.title">تواصل معنا</h2>
+                <p class="section-description-dark-small" data-i18n="contact.description">نحن هنا لخدمتكم وتلبية جميع
+                    استفساراتكم</p>
+
+                <div class="contact-detail-item">
+                    <i class="fas fa-phone"></i>
+                    <div class="detail-text">
+                        <p data-i18n="contact.phone.label">الهاتف</p>
+                        <h5> 191 943 25</h5>
+                        <h5> 190 943 25</h5>
+                    </div>
+                </div>
+                <div class="contact-detail-item">
+                    <i class="fas fa-envelope"></i>
+                    <div class="detail-text">
+                        <p data-i18n="contact.email.label">البريد الإلكتروني</p>
+                        <h5>mashawi.bawabetdamascus@gmail.com</h5>
+                    </div>
+                </div>
+                <div class="contact-detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div class="detail-text">
+                        <p data-i18n="contact.address.label">العنوان</p>
+                        <h5 data-i18n="contact.address.label2">118 شارع البيئة، بجانب معهد الزهراء – بن عروس، تونس</h5>
+                        <br>
+                    </div>
+                </div>
+
+                <div class="contact-social-media-icons">
+                    <a href="https://www.facebook.com/profile.php?id=100068532166058" target="_blank"
+                        class="social-icon facebook-contact"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/bawabetdamascus/" target="_blank"
+                        class="social-icon instagram-contact"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@mashawibawabetdam?lang=en" target="_blank"
+                        class="social-icon tiktok-contact"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://maps.app.goo.gl/xyHDPNW9UXsxVD2v6" target="_blank" rel="noopener"
+                        class="social-icon google-map-contact"><i class="fas fa-map-marker-alt"></i></a>
+                </div>
+
+                <!-- Embedded map for contact/location -->
+                <div class="contact-map" style="margin-top:16px;">
+                    <div class="map-wrapper">
+                        <iframe src="https://maps.google.com/maps?q=بوابة دمشق Bawabet Damascus&z=17&output=embed"
+                            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <p style="margin-top:6px;font-size:0.95em;color:var(--gray-text);" data-i18n="contact.map.prompt">
+                        افتح في خرائط Google: <a href="https://www.google.com/maps/place/36.7353359,10.3170223"
+                            target="_blank" rel="noopener" data-i18n="contact.map.link">عرض الموقع الكامل</a></p>
+                </div>
+            </div>
+
+            <div class="contact-form-block">
+                <form class="contact-form" id="whatsappContactForm">
+                    <div class="form-row">
+                        <input type="text" id="contact-name" placeholder="الاسم"
+                            data-i18n-placeholder="contact.form.name" required pattern="[\p{L}\s]+"
+                            title="الرجاء إدخال حروف فقط" lang="ar">
+                        <input type="tel" id="contact-phone" placeholder="رقم الهاتف"
+                            data-i18n-placeholder="contact.form.phone" required pattern="[0-9\s\-\+\(\)]+"
+                            title="الرجاء إدخال أرقام فقط">
+                    </div>
+
+                    <textarea id="contact-message" placeholder="رسالتك أو استفسارك هنا..."
+                        data-i18n-placeholder="contact.form.message" rows="6" required></textarea>
+
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fab fa-whatsapp"></i> <span data-i18n="contact.form.button">إرسال عبر واتساب</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-brand-info">
+                <img src="images/logo.png" alt="شعار بوابة دمشق" class="footer-logo">
+                <h3 class="footer-title">
+                    <span>Bawabet Damascus</span><br>
+                    <span>بوابة دمشق</span>
+                </h3>
+                <p class="footer-subtitle" data-i18n="footer.subtitle">تجربة طعام سورية أصيلة</p>
+            </div>
+            <p class="copyright-text" data-i18n="footer.copyright">&copy; 2026 Bawabet Damascus. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+
+
+    <script src="menu-data.js" defer></script>
+    <script src="i18n.js" defer></script>
+    <script src="main.js" defer></script>
+    <button class="floating-cart-btn" aria-label="View Cart">
+        <span class="side-cart-total">0.00 د.ت</span>
+        <i class="fas fa-shopping-basket"></i>
+        <span class="cart-count-badge" style="display: none;">0</span>
+    </button>
+</body>
+
+</html>

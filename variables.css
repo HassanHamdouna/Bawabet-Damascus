@@ -1,0 +1,88 @@
+/* css/_variables.css */
+:root {
+    /* Colors */
+    /* Primary palette (user provided) */
+    --color-white: #ffffff;
+    /* #ffffff */
+    --primary-red: #dd2b1c;
+    /* #dd2b1c */
+    --color-black: #000000;
+    /* #000000 */
+    --accent-dark-1: #28425d;
+    /* #28425d */
+    --accent-dark-2: #090714;
+    /* #090714 */
+
+    --dark-bg: var(--accent-dark-2);
+    --light-text: var(--color-white);
+    --secondary-dark: #333333;
+    --gray-text: #B0B0B0;
+    --border-color: #555;
+    --light-gray-bg: #F5F5F5;
+    --text-color-dark: #333;
+    --light-red-bg: #FFE5E5;
+    --icon-color: #D22B2B;
+    --white-bg: #FFFFFF;
+
+    /* Theme helpers */
+    --page-bg: var(--white-bg);
+    --page-text: var(--text-color-dark);
+    --contact-border: #E0E0E0;
+
+    /* Menu Section Colors */
+    --card-bg-light: #FFFFFF;
+    --filter-btn-bg: #EEEEEE;
+    --filter-btn-text: #555555;
+    --search-border: #CCCCCC;
+    --button-add: #D22B2B;
+    --button-add-hover: #B22020;
+    --popular-badge-bg: #D22B2B;
+    --popular-badge-text: #F8F8F8;
+
+    /* Shadows */
+    --shadow-dark: rgba(0, 0, 0, 0.4);
+    --shadow-light: rgba(0, 0, 0, 0.1);
+    /* For lighter backgrounds */
+    --shadow-medium: rgba(0, 0, 0, 0.15);
+    /* For lighter backgrounds */
+
+    /* Fonts */
+    --font-cairo: 'Cairo', sans-serif;
+    --base-font-size: 16px;
+    /* Base for rem units if you decide to use them */
+
+    /* Spacing */
+    --spacing-xs: 10px;
+    --spacing-sm: 15px;
+    --spacing-md: 20px;
+    --spacing-lg: 30px;
+    --spacing-xl: 40px;
+    --spacing-xxl: 50px;
+    --spacing-section: 80px;
+
+    /* Border Radius */
+    --border-radius-sm: 8px;
+    --border-radius-md: 10px;
+    --border-radius-lg: 15px;
+    --border-radius-circle: 50%;
+}
+
+/* Dark theme override (applied by adding .dark-theme on <html>) */
+.dark-theme {
+    --page-bg: var(--accent-dark-2);
+    --page-text: var(--light-text);
+    --card-bg-light: #0f1720;
+    /* slightly lighter than darkest bg for cards */
+    --filter-btn-bg: #12202b;
+    --filter-btn-text: var(--light-text);
+    --search-border: #23323f;
+    --button-add: var(--primary-red);
+    --button-add-hover: #b22020;
+    --gray-text: #9aa4ad;
+    --shadow-dark: rgba(0, 0, 0, 0.6);
+}
+
+/* Smooth theme transition */
+html {
+    transition: background-color 200ms ease, color 200ms ease;
+}
